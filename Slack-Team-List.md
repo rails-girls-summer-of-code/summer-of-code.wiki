@@ -4,7 +4,7 @@
 ### Adam Niedzielski 
 @adamniedzielski
 
-*supervisor*
+*supervisor*<br/>
 *Bio:* 
 
 <img src="https://avatars3.githubusercontent.com/u/2426386?v=3&s=400" width="150">
@@ -18,7 +18,7 @@ Supervisor of Team: Alsters; Hamburg, Germany (UTC +2)
 ### Alex Williams 
 @alexwllms
 
-*supervisor, front end*
+*supervisor, front end*<br/>
 *Bio:*
 
 <img src="https://avatars0.githubusercontent.com/u/3022339?v=3&s=400" width="150">
@@ -45,7 +45,7 @@ Supervisor of Team: Techylite; Nairobi, Kenya (UTC +3)
 ### Anika Lindtner 
 GH: @anikalindtner Slack: @anikalindtner
 
-*core team, supervisor lead*  
+*core team, supervisor lead*  <br/>
 *Bio: works as Travis CI. runs foundations.travis-ci.org // co-founder of @railsgirls_bln // writes at kleinerdrei.org// in love with the ocean, blue hair and fat cats.*
 
 <img src="https://cloud.githubusercontent.com/assets/1711357/7885631/4db1ee28-0625-11e5-9146-c852a7747dad.jpg" width="150">
@@ -56,7 +56,7 @@ Timezone: CEST (UTC +2)
 ### Benedikt Deicke  
 @benedikt
 
-*supervisor*
+*supervisor*<br/>
 *Bio:*
 
 <img src="https://avatars1.githubusercontent.com/u/9696?s=460" width="150">
@@ -68,7 +68,7 @@ and Team: Alpha Ruby; Luxembourg, Luxembourg (UTC +2)
 
 
 <!-- ### Cathy Nangini 
-@
+@<br/>
 *Bio:*
 
 Location: Paris, France  
@@ -78,7 +78,7 @@ Supervisor of Team: Tremors; Nairobi, Kenya (UTC +3)-->
 ### Carsten Zimmermann
 GH: @carpodaster Slack: @carpmeister
 
-*teams app lead, dev*
+*teams app lead, dev*<br/>
 *Bio:*
 
 <img src="https://avatars0.githubusercontent.com/u/164400?v=3&s=400" width="150">
@@ -86,7 +86,7 @@ GH: @carpodaster Slack: @carpmeister
 ### Claudia Gehn 
 GH: @apertoclaudi Slack: @Claudi
 
-*design*
+*design*<br/>
 *Bio:*
 
 <img src="https://s3-us-west-2.amazonaws.com/slack-files2/avatars/2015-02-09/3659820044_da385ce98a52a2b8e996_192.jpg" width=150>
@@ -97,7 +97,7 @@ Timezone: CEST (UTC +2)
 ### JZ 
 GH: @jzeta Slack: @jzeta
 
-*supervisor*
+*supervisor*<br/>
 *Bio:*
 
 <img src="https://avatars0.githubusercontent.com/u/2158875?v=3&s=400" width="150">
@@ -111,7 +111,7 @@ Supervisor of Team: Expat; Seattle, USA (UTC -7)
 
 GH: @alicetragedy Slack: @alicetragedy
 
-*core team, PR, Mentor contact*
+*core team, PR, Mentor contact*<br/>
 *Bio:* 
 
 <img src="https://avatars2.githubusercontent.com/u/3143348?v=3&s=400" width="150">
@@ -123,7 +123,7 @@ Timezone: CEST (UTC +2)
 ### Katrin Kampfrath 
 GH: @katrin-k Slack: @katrin_k
 
-*orga, supervisor*      
+*orga, supervisor* <br/>
 *Bio: Costumer Support/Communications/QA by day, co-founder of @railsgirls_bln, second home: travelling the world.*
 
 <img src="https://avatars3.githubusercontent.com/u/2246045?v=3&s=400" width="150">
@@ -136,7 +136,7 @@ and Team: Hackrgirls; Kochi, India (UTC +5.30)
 ### Lisa Passing 
 GH: @lislis Slack: lislis
 
-*Orga, front end magic, mentor*
+*Orga, front end magic, mentor*<br/>
 *Bio:*
 
 <img src="https://avatars2.githubusercontent.com/u/1006478?v=3&s=400" width="150">
@@ -149,7 +149,7 @@ Mentor for: Diaspora*
 ### Kasia Jarmołkowicz 
 @idengager
 
-*supervisor*
+*supervisor*<br/>
 *Bio:*
 
 <img src="https://avatars1.githubusercontent.com/u/2712383?v=3&s=400" width="150">
@@ -163,7 +163,7 @@ Supervisor of Team: Rubyherzilein; Berlin, Germany (UTC +2)
 ### Lieke Boon 
 @Lieke22
 
-*supervisor*
+*supervisor*<br/>
 *Bio:*
 
 <img src="https://avatars0.githubusercontent.com/u/5394212?v=3&s=400" width="150">
@@ -178,7 +178,7 @@ and Team: Rails Girls Enthusiasts; Sofia, Bulgaria (UTC +3)
 ### Magda Frankiewicz 
 @madziaf
 
-*supervisor*
+*supervisor, alumni 2014*<br/>
 *Bio:*
 
 <img src="https://avatars1.githubusercontent.com/u/6216628?v=3&s=400" width="150">
@@ -190,7 +190,7 @@ Supervisor of Team: GirlsCodersWarsaw; Warsaw, Poland (UTC +2)
 ### Markus Prinz 
 @cypher
 
-*supervisor*
+*supervisor*<br/>
 *Bio:*
 
 <img src="https://pbs.twimg.com/profile_images/2881500897/6b6f2e0421ed38520ac217b245bcd335_400x400.jpeg" width="150">
@@ -202,7 +202,7 @@ Supervisor of Team: Tessie; Vienna, Austria (UTC +2)
 ### Qian Zou 
 @Qianfinland
 
-*supervisor*
+*supervisor*<br/>
 *Bio:*
 
 <img src="https://avatars3.githubusercontent.com/u/6413964?v=3&s=460" width="150">
@@ -214,7 +214,7 @@ Supervisor of Team: R'n'B; Berlin, Germany (UTC +2)
 ### Ramón Huidobro 
 @ramonh
 
-*supervisor, dev*
+*supervisor, dev*<br/>
 *Bio:*
 
 <img src="https://avatars3.githubusercontent.com/u/656318?v=3&s=400" width="150">
@@ -227,7 +227,7 @@ Supervisor of Team: Binary; Barranquilla, Colombia (UTC -5)
 ### Sara Regan 
 GH: @sareg0 Slack: @regan.sara
 
-*core team, Student contact, supervisor*
+*core team, Student contact, supervisor*<br/>
 *Bio:*
 
 <img src="https://avatars1.githubusercontent.com/u/1307818?v=3&s=400" width="150">
@@ -239,7 +239,7 @@ Supervisor of Team: Melbourne; Melbourne, Australia (UTC +10)
 ### Verena Brodbeck 
 GH: @viddity Slack: @viddity
 
-*supervisor*
+*supervisor*<br/>
 *Bio:*
 
 <img src="https://avatars3.githubusercontent.com/u/2580640?v=3&s=400" width="150">
@@ -253,7 +253,7 @@ Supervisor of Team: Delta Quadrant; Berlin, Germany (UTC +2)
 ### Vyki Englert 
 GH: @vykster Slack: @vykster
 
-*supervisor*
+*supervisor*<br/>
 *Bio:*
 
 <img src="https://avatars3.githubusercontent.com/u/4284662?v=3&s=400" width="150">
@@ -272,7 +272,7 @@ these are people that are usually not around in Slack much, but nevertheless par
 ### Arne Brasseur 
 @plexus 
 
-*orga last years, dev*
+*orga last years, dev*<br/>
 *Bio:*
 
 <img src="https://avatars0.githubusercontent.com/u/32212?v=3&s=400" width="150">
@@ -281,14 +281,14 @@ these are people that are usually not around in Slack much, but nevertheless par
 
 ### Floor Drees
 
-*orga last years, conf and sponsor magic*
+*orga last years, conf and sponsor magic*<br/>
 *Bio:*
 
 <img src="https://avatars2.githubusercontent.com/u/1087213?v=3&s=400" width="150">
 
 ### Marc Greenstock
 GH: @marcgreenstock Slack: @marcgreenstock
-*dev*
+*dev*<br/>
 *Bio:*
 
 <img src="https://avatars3.githubusercontent.com/u/287739?v=3&s=400" width="150">
@@ -296,7 +296,7 @@ GH: @marcgreenstock Slack: @marcgreenstock
 ### Miha Reka 
 GH: @mrfoto Slack: @mrfoto 
 
-*dev*
+*dev*<br/>
 *Bio:*
 
 <img src="https://avatars1.githubusercontent.com/u/986645?v=3&s=400" width="150">
@@ -304,7 +304,7 @@ GH: @mrfoto Slack: @mrfoto
 ### Sebastian Gräßl
 GH: @bastilian Slack: @bastilian
 
-*dev*
+*dev*<br/>
 *Bio:*
 
 <img src="https://avatars0.githubusercontent.com/u/7757?v=3&s=400" width="150">
@@ -313,7 +313,7 @@ GH: @bastilian Slack: @bastilian
 
 ### Sven Fuchs 
 
-*core team, dev*
+*core team, dev*<br/>
 *Bio:*
 
 <img src="https://avatars0.githubusercontent.com/u/2208?v=3&s=400" width="150">
@@ -321,7 +321,7 @@ GH: @bastilian Slack: @bastilian
 ### Tam Eastley
 GH: @berlintam Slack: @tam
 
-*alumni, orga last years, mentor*
+*alumni 2013, orga last years, mentor*<br/>
 *Bio:*
 
 <img src="https://avatars1.githubusercontent.com/u/4237285?v=3&s=400" width="150">
@@ -331,6 +331,5 @@ Mentor of: Sounddrop
 ### Tobias Bühlmann
 GH: @tbuehlmann Slack: @tbuehlmann
 
-*dev*
+*dev*<br/>
 *Bio:*
-
