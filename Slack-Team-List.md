@@ -123,8 +123,8 @@ Timezone: CEST (UTC +2)
 ### Katrin Kampfrath 
 GH: @katrin-k Slack: @katrin_k
 
-*orga, supervisor*
-*Bio:*
+*orga, supervisor*      
+*Bio: Costumer Support/Communications/QA by day, co-founder of @railsgirls_bln, second home: travelling the world.*
 
 <img src="https://avatars3.githubusercontent.com/u/2246045?v=3&s=400" width="150">
 
@@ -333,5 +333,4 @@ GH: @tbuehlmann Slack: @tbuehlmann
 
 *dev*
 *Bio:*
-
 
