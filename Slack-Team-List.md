@@ -59,7 +59,7 @@ Timezone: CEST (UTC +2)
 
 Location: Darmstadt, Germany  
 Timezone: CEST (UTC +2)  
-Supervisor of Team: Codebenders; Delhi, India (UTC +5.30)
+Supervisor of Team: Codebenders; Delhi, India (UTC +5.30)<br/>
 and Team: Alpha Ruby; Luxembourg, Luxembourg (UTC +2)
 
 
@@ -117,7 +117,7 @@ GH: @katrin-k Slack: @katrin_k
 
 Location: Berlin, Germany  
 Timezone: CEST (UTC +2)  
-Supervisor of Team: Fanxhe; Colima, Mexico (UTC -5)
+Supervisor of Team: Fanxhe; Colima, Mexico (UTC -5)<br/>
 and Team: Hackrgirls; Kochi, India (UTC +5.30)
 
 ### Lisa Passing 
@@ -155,7 +155,7 @@ Supervisor of Team: Rubyherzilein; Berlin, Germany (UTC +2)
 
 Location: Amsterdam, Netherlands  
 Timezone: CEST (UTC +2)  
-Supervisor of Team: Cheesy; Amsterdam, Netherlands (UTC +2)
+Supervisor of Team: Cheesy; Amsterdam, Netherlands (UTC +2)<br/>
 and Team: Rails Girls Enthusiasts; Sofia, Bulgaria (UTC +3)
 
 
