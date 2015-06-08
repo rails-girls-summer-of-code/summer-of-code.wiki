@@ -84,6 +84,9 @@ GH: @apertoclaudi Slack: @Claudi
 
 <img src="https://s3-us-west-2.amazonaws.com/slack-files2/avatars/2015-02-09/3659820044_da385ce98a52a2b8e996_192.jpg" width=150>
 
+Location: Berlin, Germany  
+Timezone: CEST (UTC +2)
+
 ### JZ 
 GH: @jzeta Slack: @jzeta
 
