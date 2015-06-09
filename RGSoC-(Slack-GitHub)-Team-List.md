@@ -7,6 +7,8 @@
 *supervisor*<br/>
 *Bio:* 
 
+Web developer programming in Ruby and JavaScript. CEO http://www.sundaycoding.com  - one-man web development shop. Writes code for http://goodylabs.com, co-organizes Łódź Ruby User Group and NodeSchool Łódź.
+
 <img src="https://avatars3.githubusercontent.com/u/2426386?v=3&s=400" width="150">
 
 
