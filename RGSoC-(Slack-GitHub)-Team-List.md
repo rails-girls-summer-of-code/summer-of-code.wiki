@@ -5,9 +5,9 @@
 @adamniedzielski
 
 *supervisor*<br/>
-*Bio:* 
+*Bio:
 
-Web developer programming in Ruby and JavaScript. CEO http://www.sundaycoding.com  - one-man web development shop. Writes code for http://goodylabs.com, co-organizes Łódź Ruby User Group and NodeSchool Łódź.
+Web developer programming in Ruby and JavaScript. CEO http://www.sundaycoding.com  - one-man web development shop. Writes code for http://goodylabs.com, co-organizes Łódź Ruby User Group and NodeSchool Łódź.*
 
 <img src="https://avatars3.githubusercontent.com/u/2426386?v=3&s=400" width="150">
 
@@ -69,13 +69,13 @@ Supervisor of Team: Codebenders; Delhi, India (UTC +5.30)<br/>
 and Team: Alpha Ruby; Luxembourg, Luxembourg (UTC +2)
 
 
-<!-- ### Cathy Nangini 
+### Cathy Nangini 
 @<br/>
 *Bio:*
 
 Location: Paris, France  
 Timezone: CEST (UTC +2)  
-Supervisor of Team: Tremors; Nairobi, Kenya (UTC +3)-->
+Supervisor of Team: Tremors; Nairobi, Kenya (UTC +3)
 
 ### Carsten Zimmermann
 GH: @carpodaster Slack: @carpmeister
