@@ -218,7 +218,7 @@ Supervisor of Team: R'n'B; Berlin, Germany (UTC +2)
 
 *supervisor, dev*<br/>
 *Bio:*
-Fun loving fella. Coding instructor for kids. Nintendo geek. Loud laugher. Hiking enjoyer. Hugging enthusiast.
+Fun loving fella. Coding instructor for kids. Nintendo geek. Loud laugher. Hiking enjoyer. Dogs and Turtles fanatic. Hugging enthusiast.
 
 <img src="https://avatars3.githubusercontent.com/u/656318?v=3&s=400" width="150">
 
