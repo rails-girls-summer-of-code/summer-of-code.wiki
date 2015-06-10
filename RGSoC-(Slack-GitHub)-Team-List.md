@@ -189,11 +189,11 @@ Timezone: CEST (UTC +2)
 Supervisor of Team: GirlsCodersWarsaw; Warsaw, Poland (UTC +2)
 
 ### Markus Prinz 
-Twitter: @nuclearsquid
+Twitter: @nuclearsquid  
 Slack & GitHub: @cypher
 
 *supervisor*<br/>
-*Bio:* Trimethylxanthine addict. Recovering perfectionist. Programming language enthusiast.
+*Bio: Trimethylxanthine addict. Recovering perfectionist. Programming language enthusiast.*
 
 <img src="https://pbs.twimg.com/profile_images/2881500897/6b6f2e0421ed38520ac217b245bcd335_400x400.jpeg" width="150">
 
