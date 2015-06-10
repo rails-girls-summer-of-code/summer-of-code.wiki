@@ -148,14 +148,14 @@ Mentor for: Diaspora*
 
 
 ### Kasia Jarmołkowicz 
-@idengager
+GH: @idengager, Slack: @kasia
 
 *supervisor*<br/>
-*Bio:*
+*Bio: Junior Rails developer. Rails Girls alumna, organiser and coach. Cheesecake is delicious.*
 
 <img src="https://avatars1.githubusercontent.com/u/2712383?v=3&s=400" width="150">
 
-Location: Łódź, Poland  
+Location: Łódź/Kraków, Poland  
 Timezone: CEST (UTC +2)  
 Supervisor of Team: Rubyherzilein; Berlin, Germany (UTC +2)  
 
