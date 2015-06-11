@@ -88,7 +88,7 @@ GH: @carpodaster Slack: @carpmeister
 GH: @apertoclaudi Slack: @Claudi
 
 *design*<br/>
-*Bio:*Works as a designer in an agency in Berlin. Loves Gifs, Cats and Glitter.
+*Bio: Works as a designer in an agency. Loves Gifs, Cats and Glitter.*
 
 <img src="https://s3-us-west-2.amazonaws.com/slack-files2/avatars/2015-02-09/3659820044_da385ce98a52a2b8e996_192.jpg" width=150>
 
