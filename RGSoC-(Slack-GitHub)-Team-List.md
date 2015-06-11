@@ -257,7 +257,7 @@ Supervisor of Team: Delta Quadrant; Berlin, Germany (UTC +2)
 GH: @vykster Slack: @vykster
 
 *supervisor*<br/>
-*Bio:*
+*Bio:* Vyki was a RGSoC student in the summer of 2013 as part of Team Dysania with JZ!! After RGSoC Vyki spend a year working as a Jr Dev for NationBuilder, a startup in Downtown Los Angeles, CA USA. While working for other people is dandy, Vyki ran off in Dec of 2014 and started her own software consultancy with a co-worker. That consultancy, [Compiler LA](http://compiler.la), takes up more than it's fair share of her waking hours, but she love it very very much. One day soon that little consultancy hopes to be a RGSoC sponsor! More on Vyki: [http://compiler.la/team]([http://compiler.la/team)
 
 <img src="https://avatars3.githubusercontent.com/u/4284662?v=3&s=400" width="150">
 
