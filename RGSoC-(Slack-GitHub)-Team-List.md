@@ -20,7 +20,7 @@ Supervisor of Team: Alsters; Hamburg, Germany (UTC +2)
 @alexwllms
 
 *Supervisor, Frontend Developer*<br/>
-*Bio: London-based Frontend Developer working for [Forward Partners](https://www.forwardpartners.com) a startup accelerator and venture capital firm in Hoxton, East London. Loves building accessible, beautiful web products with good CSS architecture and performance.*
+*Bio: London-based Frontend Developer working for [Forward Partners](http://www.forwardpartners.com) a startup accelerator and venture capital firm in Hoxton, East London. Loves building accessible, beautiful web products with good CSS architecture and performance.*
 
 <img src="https://avatars0.githubusercontent.com/u/3022339?v=3&s=400" width="150">
 
